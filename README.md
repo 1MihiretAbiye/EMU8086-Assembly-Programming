@@ -2,53 +2,33 @@
 
 ## Overview
 
-This repository contains practical 8086 Assembly Language exercises
-developed using EMU8086. The programs demonstrate basic data movement,
-arithmetic operations, and the use of 8-bit and 16-bit registers.
+This repository contains practical 8086 Assembly Language programming exercises developed using EMU8086. The exercises demonstrate basic data movement and arithmetic operations using 8-bit and 16-bit registers.
 
 ## Learning Objectives
 
--   Understand the `MOV` instruction.
--   Perform 8-bit and 16-bit addition.
--   Perform subtraction using `SUB`.
--   Use `INC` and `DEC` to modify register values.
--   Perform unsigned multiplication using `MUL`.
--   Work with 8-bit and 16-bit registers.
--   Practice hexadecimal values in 8086 Assembly Language.
+- Understand the `MOV` instruction
+- Perform 8-bit and 16-bit addition
+- Perform subtraction using `SUB`
+- Increment and decrement register values
+- Perform unsigned multiplication using `MUL`
+- Work with 8086 registers
+- Understand hexadecimal values and arithmetic operations
 
 ## Programs
 
-  No.   Program           Description
-  ----- ----------------- -----------------------------------------
-  01    MOV Instruction   Transfers data between registers
-  02    8-bit Addition    Adds two 8-bit values
-  03    16-bit Addition   Adds two 16-bit values
-  04    SUB Instruction   Subtracts one 16-bit value from another
-  05    INC Instruction   Increments a register by 1
-  06    DEC Instruction   Decrements a register by 1
-  07    MUL Instruction   Performs unsigned multiplication
+| # | Program | Description | Expected Result |
+|---|---|---|---|
+| 01 | MOV Instruction | Transfers data between registers | `BX = 1234H` |
+| 02 | 8-bit Addition | Adds two 8-bit values | `AL = 3AH` |
+| 03 | 16-bit Addition | Adds two 16-bit values | `AX = 1336H` |
+| 04 | SUB Instruction | Subtracts one 16-bit value from another | `AX = 0020H` |
+| 05 | INC Instruction | Increments a 16-bit register by 1 | `AX = 567AH` |
+| 06 | DEC Instruction | Decrements an 8-bit register by 1 | `BL = 23H` |
+| 07 | MUL Instruction | Performs unsigned multiplication | `AX = 0014H` |
 
-## Project Structure
+## Example: 8-bit Addition
 
-``` text
-EMU8086-Assembly-Programming/
-├── README.md
-├── programs/
-│   ├── 01_MOV_instruction.asm
-│   ├── 02_ADD_8bit.asm
-│   ├── 03_ADD_16bit.asm
-│   ├── 04_SUB_instruction.asm
-│   ├── 05_INC_instruction.asm
-│   ├── 06_DEC_instruction.asm
-│   └── 07_MUL_instruction.asm
-└── screenshots/
-```
-
-## Example
-
-### 8-bit Addition
-
-``` asm
+```asm
 ORG 100H
 
 MOV AL, 25H
@@ -58,9 +38,15 @@ ADD AL, BL
 RET
 ```
 
-### 16-bit Addition
+### Result
 
-``` asm
+```text
+25H + 15H = 3AH
+```
+
+## Example: 16-bit Addition
+
+```asm
 ORG 100H
 
 MOV AX, 1234H
@@ -70,28 +56,48 @@ ADD AX, BX
 RET
 ```
 
-## How to Run
+### Result
 
-1.  Open EMU8086.
-2.  Open one of the `.asm` files from the `programs` folder.
-3.  Compile the program.
-4.  Run the program.
-5.  Inspect the register values to observe the result.
+```text
+1234H + 0102H = 1336H
+```
 
 ## Tools and Technologies
 
--   EMU8086
--   8086 Assembly Language
--   x86 Registers
--   Hexadecimal Number System
+- EMU8086
+- 8086 Assembly Language
+- x86 Registers
+- Hexadecimal Number System
+
+## Project Structure
+
+```text
+EMU8086-Assembly-Programming/
+│
+├── README.md
+├── 01_MOV_instruction.asm
+├── 02_ADD_8bit.asm
+├── 03_ADD_16bit.asm
+├── 04_SUB_instruction.asm
+├── 05_INC_instruction.asm
+├── 06_DEC_instruction.asm
+└── 07_MUL_instruction.asm
+```
+
+## How to Run
+
+1. Open an Assembly program in an 8086-compatible emulator such as EMU8086.
+2. Compile the program.
+3. Run or emulate the program.
+4. Inspect the relevant registers to verify the result.
 
 ## Author
 
-**Mihiret Abiye**\
-Computer Science Graduate \| Software Development & IT
+**Mihiret Abiye**
+
+Computer Science Graduate | Software Development & IT
 
 ## Purpose
 
-This repository demonstrates practical work in 8086 Assembly Language
-programming and provides a portfolio-ready collection of basic
+This project demonstrates practical experience with fundamental 8086 Assembly Language instructions and low-level programming concepts.
 instruction exercises.
