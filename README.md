@@ -75,13 +75,15 @@ RET
 EMU8086-Assembly-Programming/
 │
 ├── README.md
-├── 01_MOV_instruction.asm
-├── 02_ADD_8bit.asm
-├── 03_ADD_16bit.asm
-├── 04_SUB_instruction.asm
-├── 05_INC_instruction.asm
-├── 06_DEC_instruction.asm
-└── 07_MUL_instruction.asm
+│
+└── programs/
+    ├── 01_MOV_instruction.asm
+    ├── 02_ADD_8bit.asm
+    ├── 03_ADD_16bit.asm
+    ├── 04_SUB_instruction.asm
+    ├── 05_INC_instruction.asm
+    ├── 06_DEC_instruction.asm
+    └── 07_MUL_instruction.asm
 ```
 
 ## How to Run
